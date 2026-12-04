@@ -1,3 +1,5 @@
+> Maintained in [chirag127/li-connection-export-userscript](https://github.com/chirag127/li-connection-export-userscript). [Install](https://raw.githubusercontent.com/chirag127/li-connection-export-userscript/main/li-connection-export.user.js) · [Catalog](https://chirag127.github.io/userscripts/)
+
 # LinkedIn Connection Export
 
 Exports connections to CSV or JSON with name, headline and profile URL, paging the Voyager API.
@@ -7,7 +9,7 @@ Exports connections to CSV or JSON with name, headline and profile URL, paging t
 Follow the [install guide](https://github.com/chirag127/userscript-install-guide), then install:
 
 ```
-https://github.com/chirag127/li-connection-export-userscript/raw/main/li-connection-export-userscript.user.js
+https://raw.githubusercontent.com/chirag127/li-connection-export-userscript/main/li-connection-export.user.js
 ```
 
 ## Usage

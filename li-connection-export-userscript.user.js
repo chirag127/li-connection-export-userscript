@@ -8,9 +8,9 @@
 // @match        https://www.linkedin.com/mynetwork/*
 // @icon         https://www.linkedin.com/favicon.ico
 // @homepageURL  https://github.com/chirag127/li-connection-export-userscript
-// @supportURL   https://github.com/chirag127/li-connection-export-userscript/issues
-// @downloadURL  https://github.com/chirag127/li-connection-export-userscript/raw/main/li-connection-export-userscript.user.js
-// @updateURL    https://github.com/chirag127/li-connection-export-userscript/raw/main/li-connection-export-userscript.user.js
+// @supportURL  https://github.com/chirag127/li-connection-export-userscript/issues
+// @downloadURL  https://raw.githubusercontent.com/chirag127/li-connection-export-userscript/main/li-connection-export.user.js
+// @updateURL  https://raw.githubusercontent.com/chirag127/li-connection-export-userscript/main/li-connection-export.user.js
 // @grant        none
 // @noframes
 // @run-at       document-idle
