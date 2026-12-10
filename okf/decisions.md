@@ -14,4 +14,4 @@ generated: {by: claude-code, at: 2026-12-07}
 - Cap at 4000 rows and add random 120-300 ms pacing to stay bounded.
 - DOM fallback exists because Voyager response shapes change.
 - Install steps live in the shared install guide; link it, do not duplicate.
-- The `-userscript.user.js` copy exists [GUESS] for compatibility with the repo name `li-connection-export-userscript`.
+- Only `li-connection-export.user.js` ships (2026-12-10). The byte-identical `li-connection-export-userscript.user.js` copy was removed. Its `@updateURL` already pointed at `li-connection-export.user.js`, so installs made from the copy keep updating.

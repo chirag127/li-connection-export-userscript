@@ -29,7 +29,6 @@ Gray: reads your own data through the site API.
 ## Development
 
 - No build and no dependencies. `li-connection-export.user.js` is the product.
-- `li-connection-export-userscript.user.js` is a byte-identical copy.
 - Syntax check: `node --check li-connection-export.user.js` (no output means OK).
 - Live behavior needs a manual check on a matching LinkedIn page.
 
@@ -40,7 +39,6 @@ Constants in the script: `PAGE = 40` rows per request, `MAX = 4000` rows. No set
 ## Layout
 
 - `li-connection-export.user.js` - the userscript
-- `li-connection-export-userscript.user.js` - identical copy
 - `AGENTS.md` - agent rules
 - `okf/` - knowledge bundle
 

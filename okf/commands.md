@@ -15,14 +15,6 @@ node --check li-connection-export.user.js
 
 Healthy output: nothing, exit code 0. This does not test live-site behavior.
 
-## Copy parity check (verified 2026-12-07)
-
-```sh
-cmp li-connection-export.user.js li-connection-export-userscript.user.js && echo SAME
-```
-
-Healthy output: `SAME`.
-
 ## In-page actions
 
 Open My Network, Connections. Press the chip or Alt+E.
